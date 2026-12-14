@@ -1,0 +1,20 @@
+const nameInput = document.querySelector("#name");
+const button = document.querySelector("#greet");
+const message = document.querySelector("#message");
+
+message.textContent = "Enter your name to begin.";
+
+button.addEventListener("click", () => {
+    const name = nameInput.value.trim();
+
+    if (name === "") {
+        message.textContent = "Please enter your name.";
+        return;
+    }
+
+    message.textContent = `Hello, ${name}! Welcome to CCS06.`;
+});
+
+nameInput.addEventListener("input", () => {
+    message.textContent = "Click Greet Me when you are ready.";
+})

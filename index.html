@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Profile</title>
+
+    <!-- Connect CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Student Profile</h1>
+        <p>Welcome to CCS06 Web Development Foundations</p>
+    </header>
+
+    <main class="layout">
+        <section class="card">
+            <h2>Welcome!</h2>
+            <p>Enter your name below and click the button.</p>
+            <label for="name">Your Name:</label>
+            <input type="text" id="name" placeholder="Enter your name">
+            <button id="greet">Greet Me</button>
+            <p id="message" aria-live="polite"></p>
+        </section>
+
+        <section class="card">
+            <h2>About CCS06</h2>
+            <p>CCS06 introduces the foundations of web development using HTML, CSS, Javascript, and Typescript.</p>
+            <h3>What You Will Learn</h3>
+            <ul>
+                <li>HTML Webpage Structure</li>
+                <li>CSS Styling and Responsive Design</li>
+                <li>Javascript Events and DOM</li>
+                <li>Typescript Fundamentals</li>
+            </ul>
+        </section>
+    </main>
+
+    <footer>
+        <p>CCS06 | Web Development Foundations </p>
+    </footer>
+    <!-- Connect JavaScript -->
+    <script src="app.js"></script>
+</body>
+</html>
